@@ -1,0 +1,22 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Временные файлы
+*.tmp
+*.bak
+~$*
+
+# Python (если используешь)
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Локальные заметки
+notes.local.md

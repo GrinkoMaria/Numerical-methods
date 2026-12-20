@@ -1,0 +1,14 @@
+{
+  "discipline": "Численные методы",
+  "repository": "Numerical-methods",
+  "student": {
+    "name": "Гринко Мария",
+    "group": "РПО-3 2025"
+  },
+  "submission": {
+    "practiceDir": "Practice",
+    "homeworkDir": "HomeWorks",
+    "controlWorksDir": "ControlWorks",
+    "theoryDir": "Theory"
+  }
+}
